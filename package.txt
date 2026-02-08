@@ -1,0 +1,12 @@
+Guna.Ul2.WinForms.2.0.4.7
+Newtonsoft.Json.13.0.4
+System.Text.Json.10.0.2
+
+
+
+
+--------------ERROR--------------------
+System.Numerics.Vectors.4.6.1
+Microsoft.Bcl.AsyncInterfaces.10.0.2
+System.Buffers.4.6.1
+System.Text.Encodings.Web.10.0.2
